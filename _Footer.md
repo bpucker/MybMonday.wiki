@@ -1,0 +1,1 @@
+#MybMonday is maintained by the [Pucker lab](https://www.tu-braunschweig.de/en/ifp/pbb) at TU Braunschweig
