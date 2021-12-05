@@ -1,4 +1,4 @@
-# **Collection of papers about genome wide MYB investigations**
+# **Collection of papers about genome-wide MYB investigations**
 
 | Family | Species | TrivialName | NumberOfMYBs | NumberOfR2R3-MYBs | Reference | Title |
 | ----- | ---------- | ---------- | ---------- | ---------- | ---------- | ----- |
