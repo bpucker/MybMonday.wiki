@@ -4,6 +4,7 @@
 | ----- | ---------- | ---------- | ---------- | ---------- | ---------- | ----- |
 | Acanthaceae | <i>Avicennia marina</i> | white mangrove | - | 185 | [Pradhan <i>et al.</i>, 2021](https://doi.org/10.3390/agronomy11010123) | Genome Wide Identification and Analysis of the R2R3-MYB Transcription Factor Gene Family in the Mangrove Avicennia marina |
 | Amborellaceae | <i>Amborella trichopoda</i> | - | 56 | 52 | [Du <i>et al.</i>, 2015](https://doi.org/10.1038/srep11037) | The Evolutionary History of R2R3-MYB Proteins Across 50 Eukaryotes: New Insights Into Subfamily Classification and Expansion |
+| Asteraceae | <i>Helianthus annuus</i> | sunflower | - | - | [Ahmad <i>et al.</i>, 2021](https://doi.org/10.1016/j.sjbs.2021.06.009) | Comparative genomic analysis of MYB transcription factors for cuticular wax biosynthesis and drought stress tolerance in Helianthus annuus L. |
 | Bathycoccaceae | <i>Ostreococcus lucimarinus</i> | - | 9 | - | [Du <i>et al.</i>, 2013](https://doi.org/10.1093/dnares/dst021) | Genome-Wide Identification and Evolutionary and Expression Analyses of MYB-Related Genes in Land Plants |
 | Bathycoccaceae | <i>Ostreococcus tauri</i> | - | 12 | - | [Du <i>et al.</i>, 2013](https://doi.org/10.1093/dnares/dst021) | Genome-Wide Identification and Evolutionary and Expression Analyses of MYB-Related Genes in Land Plants |
 | Brassicaceae | <i>Arabidopsis thaliana</i> | arabidopsis | 131 | 126 | [Stracke <i>et al.</i>, 2001](https://doi.org/10.1016/S1369-5266(00)00199-0) | The R2R3-MYB gene family in <i>Arabidopsis thaliana</i> |
