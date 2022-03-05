@@ -1,5 +1,8 @@
 # **Collection of papers about genome-wide MYB investigations**
 
+Here is a short URL to refer to this page: https://lnk.tu-bs.de/RQcHMD
+
+
 | Family | Species | TrivialName | NumberOfMYBs | NumberOfR2R3-MYBs | Reference | Title |
 | ----- | ---------- | ---------- | ---------- | ---------- | ---------- | ----- |
 | Acanthaceae | <i>Avicennia marina</i> | white mangrove | - | 185 | [Pradhan <i>et al.</i>, 2021](https://doi.org/10.3390/agronomy11010123) | Genome Wide Identification and Analysis of the R2R3-MYB Transcription Factor Gene Family in the Mangrove Avicennia marina |
