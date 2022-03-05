@@ -1,5 +1,7 @@
 # Collection of studies characterizing individual MYBs
 
+Here is a short URL to refer to this page: https://lnk.tu-bs.de/fX3in9
+
 
 | Family | Species | TrivialName | MYB_Name | MYB_Function | Evidence | Reference | Title |
 | ----- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | ----- |
