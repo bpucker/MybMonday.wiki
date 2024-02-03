@@ -1,7 +1,5 @@
 # **Collection of papers about genome-wide MYB investigations**
 
-Here is a short URL to refer to this page: https://lnk.tu-bs.de/RQcHMD
-
 
 | Family | Species | TrivialName | NumberOfMYBs | NumberOfR2R3-MYBs | Reference | Title |
 | ----- | ---------- | ---------- | ---------- | ---------- | ---------- | ----- |
